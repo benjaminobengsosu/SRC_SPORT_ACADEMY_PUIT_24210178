@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Session - SRC Sports Academy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="SRC Sports Academy home">
+            <span class="brand-mark">SRC</span>
+            <span>Sports Academy</span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-controls="nav-list" aria-expanded="false">Menu</button>
+
+        <nav aria-label="Main navigation">
+            <ul class="nav-list" id="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="activities.html">Activities</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a class="active" href="booking.html" aria-current="page">Book</a></li>
+                <li><a href="register.html">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="form-layout">
+            <div class="form-visual">
+                <img src="assets/images/training.jpg" alt="Students doing fitness training on exercise mats">
+                <div>
+                    <p class="eyebrow">Ready to train?</p>
+                    <h1>Book a Training Session</h1>
+                    <p>Choose your sport, pick a date, and reserve a place for your next academy session.</p>
+                </div>
+            </div>
+
+            <form class="form-card" data-message="Your booking request has been received.">
+                <label for="booking-name">Name</label>
+                <input type="text" id="booking-name" name="name" placeholder="Your full name" required>
+
+                <label for="sport">Sport</label>
+                <select id="sport" name="sport" required>
+                    <option value="">Choose a sport</option>
+                    <option>Football</option>
+                    <option>Judo</option>
+                    <option>Volleyball</option>
+                    <option>Skating</option>
+                    <option>Basketball</option>
+                    <option>Athletics</option>
+                    <option>Swimming</option>
+                    <option>Long jump</option>
+                    <option>High jump</option>
+                </select>
+
+                <label for="booking-date">Date</label>
+                <input type="date" id="booking-date" name="date" required>
+
+                <button class="btn btn-primary" type="submit">Submit booking</button>
+                <p class="form-status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>(c) 2026 SRC Sports Academy. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

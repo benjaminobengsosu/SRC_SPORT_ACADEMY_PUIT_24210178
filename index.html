@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SRC Sports Academy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="SRC Sports Academy home">
+            <span class="brand-mark">SRC</span>
+            <span>Sports Academy</span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-controls="nav-list" aria-expanded="false">Menu</button>
+
+        <nav aria-label="Main navigation">
+            <ul class="nav-list" id="nav-list">
+                <li><a class="active" href="index.html" aria-current="page">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="activities.html">Activities</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="booking.html">Book</a></li>
+                <li><a href="register.html">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero hero-home">
+            <video class="hero-video" autoplay muted loop playsinline poster="assets/images/event-huddle.jpg" aria-hidden="true">
+                <source src="assets/videos/homepage-training.webm" type="video/webm">
+            </video>
+
+            <div class="hero-content">
+                <p class="eyebrow">Train with purpose</p>
+                <h1>SRC Sports Academy</h1>
+                <p>Real coaching, active students, and competitive sports programs for learners who want to build skill, confidence, and discipline.</p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="booking.html">Book a session</a>
+                    <a class="btn btn-secondary" href="activities.html">Explore sports</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats-band" aria-label="Academy highlights">
+            <div>
+                <strong>9+</strong>
+                <span>Sports programs</span>
+            </div>
+            <div>
+                <strong>6</strong>
+                <span>Weekly training days</span>
+            </div>
+            <div>
+                <strong>3</strong>
+                <span>Major events ahead</span>
+            </div>
+        </section>
+
+        <section class="page-section">
+            <div class="section-intro">
+                <p class="eyebrow">Popular activities</p>
+                <h2>Find your next training session</h2>
+                <p>Search the academy sports list and choose the activity that matches your goals.</p>
+            </div>
+
+            <div class="search-section">
+                <label for="search">Search sports</label>
+                <input type="search" id="search" placeholder="Try football, judo, swimming...">
+            </div>
+
+            <div class="card-grid" id="sports-list">
+                <article class="sport-card card" data-sport="football team training">
+                    <img src="assets/images/event-huddle.jpg" alt="Youth soccer players with their coach on a field">
+                    <div>
+                        <span class="tag">Team sport</span>
+                        <h3>Football</h3>
+                        <p>Improve touch, movement, decision making, and match confidence.</p>
+                    </div>
+                </article>
+
+                <article class="sport-card card" data-sport="rugby strength teamwork">
+                    <img src="assets/images/training.jpg" alt="Students doing fitness training on exercise mats">
+                    <div>
+                        <span class="tag">Strength</span>
+                        <h3>Rugby</h3>
+                        <p>Build power, speed, teamwork, and safe contact technique.</p>
+                    </div>
+                </article>
+
+                <article class="sport-card card" data-sport="volleyball indoor court teamwork">
+                    <img src="assets/images/volleyball.jpg" alt="Volleyball players competing at the net">
+                    <div>
+                        <span class="tag">Coordination</span>
+                        <h3>Volleyball</h3>
+                        <p>Train serving, setting, blocking, and court communication.</p>
+                    </div>
+                </article>
+
+                <article class="sport-card card" data-sport="judo taekwondo martial arts self defense">
+                    <img src="assets/images/judo.jpg" alt="Judo athletes practicing a throw on a mat">
+                    <div>
+                        <span class="tag">Discipline</span>
+                        <h3>Judo and Taekwondo</h3>
+                        <p>Develop balance, flexibility, focus, and self-defense basics.</p>
+                    </div>
+                </article>
+
+                <article class="sport-card card" data-sport="basketball jumping shooting">
+                    <img src="assets/images/basketball.jpg" alt="Basketball entering a hoop during a game">
+                    <div>
+                        <span class="tag">Agility</span>
+                        <h3>Basketball</h3>
+                        <p>Practice shooting, footwork, passing, and game awareness.</p>
+                    </div>
+                </article>
+
+                <article class="sport-card card" data-sport="swimming endurance water safety">
+                    <img src="assets/images/swimming.jpg" alt="Swimmers racing in marked pool lanes">
+                    <div>
+                        <span class="tag">Endurance</span>
+                        <h3>Swimming</h3>
+                        <p>Build water confidence, breathing control, and steady endurance.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="feature-strip">
+            <img src="assets/images/hero-football.jpg" alt="Athletes running together during training">
+            <div>
+                <p class="eyebrow">Why students choose SRC</p>
+                <h2>Training that feels organized, serious, and welcoming.</h2>
+                <p>Every session is built around clear coaching, active drills, and visible progress. Students can book a session, join academy events, and follow updates from one simple site.</p>
+                <a class="text-link" href="about.html">Learn about the academy</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>(c) 2026 SRC Sports Academy. All rights reserved.</p>
+        <p class="media-credit">Hero video: <a href="https://commons.wikimedia.org/wiki/File:Children%27s_association_football_01.webm">Nicholas Gemini via Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, no changes.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

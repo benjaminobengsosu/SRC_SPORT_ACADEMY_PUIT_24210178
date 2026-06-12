@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activities - SRC Sports Academy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="SRC Sports Academy home">
+            <span class="brand-mark">SRC</span>
+            <span>Sports Academy</span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-controls="nav-list" aria-expanded="false">Menu</button>
+
+        <nav aria-label="Main navigation">
+            <ul class="nav-list" id="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a class="active" href="activities.html" aria-current="page">Activities</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="booking.html">Book</a></li>
+                <li><a href="register.html">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero hero-activities hero-small">
+            <div class="hero-content">
+                <p class="eyebrow">Active programs</p>
+                <h1>Sports Activities</h1>
+                <p>Choose from field, court, pool, and martial arts training designed for steady student improvement.</p>
+            </div>
+        </section>
+
+        <section class="page-section">
+            <div class="section-intro">
+                <p class="eyebrow">Available sessions</p>
+                <h2>Train across multiple disciplines</h2>
+                <p>Each activity combines warm-ups, skill drills, coaching feedback, and team practice.</p>
+            </div>
+
+            <div class="card-grid activities">
+                <article class="sport-card card">
+                    <img src="assets/images/training.jpg" alt="Students doing fitness training on exercise mats">
+                    <div>
+                        <span class="tag">Strength</span>
+                        <h3>Wrestling</h3>
+                        <p>Build strength, endurance, and discipline through supervised training.</p>
+                    </div>
+                </article>
+
+                <article class="sport-card card">
+                    <img src="assets/images/judo.jpg" alt="Judo athletes practicing a throw on a mat">
+                    <div>
+                        <span class="tag">Martial arts</span>
+                        <h3>Taekwondo</h3>
+                        <p>Improve flexibility, focus, and self-defense through martial arts technique.</p>
+                    </div>
+                </article>
+
+                <article class="sport-card card">
+                    <img src="assets/images/judo.jpg" alt="Judo athletes training on a yellow mat">
+                    <div>
+                        <span class="tag">Balance</span>
+                        <h3>Judo</h3>
+                        <p>Master balance, coordination, grip control, and throwing techniques.</p>
+                    </div>
+                </article>
+
+                <article class="sport-card card">
+                    <img src="assets/images/volleyball.jpg" alt="Volleyball action near the net">
+                    <div>
+                        <span class="tag">Teamwork</span>
+                        <h3>Volleyball</h3>
+                        <p>Enhance teamwork, serving, setting, and court coordination.</p>
+                    </div>
+                </article>
+
+                <article class="sport-card card">
+                    <img src="assets/images/swimming.jpg" alt="Swimmers racing in marked pool lanes">
+                    <div>
+                        <span class="tag">Endurance</span>
+                        <h3>Swimming</h3>
+                        <p>Develop water confidence, breathing rhythm, and full-body fitness.</p>
+                    </div>
+                </article>
+
+                <article class="sport-card card">
+                    <img src="assets/images/basketball.jpg" alt="Basketball dropping through a hoop">
+                    <div>
+                        <span class="tag">Agility</span>
+                        <h3>Basketball</h3>
+                        <p>Practice shooting, jumping, movement, and quick decision making.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="page-section qa-section">
+            <div class="section-intro">
+                <p class="eyebrow">Questions</p>
+                <h2>Ask about a sport</h2>
+                <p>Send a quick question and the academy team will guide you to the right activity.</p>
+            </div>
+
+            <form class="form-card compact-form" onsubmit="return submitQuestion()">
+                <label for="question">Your question</label>
+                <input type="text" id="question" placeholder="Which sport should I start with?" required>
+                <button class="btn btn-primary" type="submit">Submit question</button>
+                <p class="form-status" id="response" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>(c) 2026 SRC Sports Academy. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

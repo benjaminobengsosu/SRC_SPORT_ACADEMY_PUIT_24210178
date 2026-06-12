@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - SRC Sports Academy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="SRC Sports Academy home">
+            <span class="brand-mark">SRC</span>
+            <span>Sports Academy</span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-controls="nav-list" aria-expanded="false">Menu</button>
+
+        <nav aria-label="Main navigation">
+            <ul class="nav-list" id="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="activities.html">Activities</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="booking.html">Book</a></li>
+                <li><a class="active" href="register.html" aria-current="page">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="form-layout reverse">
+            <div class="form-visual">
+                <img src="assets/images/event-huddle.jpg" alt="Coach sitting with youth soccer players on a sunny field">
+                <div>
+                    <p class="eyebrow">Join the academy</p>
+                    <h1>Student Registration</h1>
+                    <p>Create your academy profile and receive updates about training sessions, events, and new programs.</p>
+                </div>
+            </div>
+
+            <form class="form-card" data-message="Registration submitted successfully.">
+                <label for="register-name">Name</label>
+                <input type="text" id="register-name" name="name" placeholder="Your full name" required>
+
+                <label for="register-email">Email</label>
+                <input type="email" id="register-email" name="email" placeholder="you@example.com" required>
+
+                <label for="register-password">Password</label>
+                <input type="password" id="register-password" name="password" placeholder="Create a password" required>
+
+                <label class="check-row" for="newsletter">
+                    <input type="checkbox" id="newsletter" name="newsletter">
+                    <span>Subscribe to academy updates</span>
+                </label>
+
+                <button class="btn btn-primary" type="submit">Register</button>
+                <p class="form-status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>(c) 2026 SRC Sports Academy. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
